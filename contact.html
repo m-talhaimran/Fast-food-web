@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Reservations | Food Heaven Karachi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announce">🔥 Free Karachi Delivery on Orders Above Rs. 2,000 | <span>Use Code HEAVEN10 for 10% OFF</span></div>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><strong>Food Heaven</strong><small>A LITTLE TASTE OF HEAVEN</small></a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="deals.html">Hot Deals</a>
+        <a href="about.html">Our Story</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <span class="pill">Delivery • 30 Mins</span>
+        <a href="menu.html" class="btn btn-red btn-small">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <span class="eyebrow">THERE'S ALWAYS A SEAT FOR YOU.</span>
+      <h1>Come hungry. Leave happy.</h1>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container contact-grid">
+
+      <!-- Left Column: Branch Info + Map -->
+      <div class="panel">
+        <h2>Your neighborhood heaven.</h2>
+        <ul class="info-list">
+          <li><strong>📍 KARACHI FLAGSHIP BRANCH</strong>123 Main Street, Clifton Block 4, Karachi</li>
+          <li><strong>🕛 OPEN EVERY DAY</strong>12:00 PM – 2:00 AM</li>
+          <li><strong>📞 PHONE</strong>0312 1028213</li>
+          <li><strong>✉️ EMAIL</strong>imrantalha957@gmail.com</li>
+        </ul>
+        <!-- Embedded Google Map (Clifton Block 4, Karachi) -->
+        <iframe class="map-frame" title="Food Heaven location map"
+          src="https://www.google.com/maps?q=Clifton+Block+4,+Karachi,+Pakistan&output=embed"
+          loading="lazy" allowfullscreen></iframe>
+      </div>
+
+      <!-- Right Column: Table Reservation Form -->
+      <div class="panel">
+        <h2>Make room for good times.</h2>
+
+        <!-- Confirmation banner (shown with :target when button is clicked) -->
+        <div class="booked-banner" id="booked">✅ Thank you! Your table request has been received. We will call you shortly to confirm.</div>
+
+        <form action="#booked" method="get">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option>1 Guest</option><option>2 Guests</option><option selected>3 Guests</option>
+                <option>4 Guests</option><option>5 Guests</option><option>6 Guests</option><option>7+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="time">Time slot</label>
+            <select id="time" name="time">
+              <option>12:00 PM – 2:00 PM</option><option>2:00 PM – 4:00 PM</option><option>4:00 PM – 6:00 PM</option>
+              <option>6:00 PM – 8:00 PM</option><option selected>8:00 PM – 10:00 PM</option>
+              <option>10:00 PM – 12:00 AM</option><option>12:00 AM – 2:00 AM</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="name">Your name</label><input type="text" id="name" name="name" placeholder="e.g. Ali Khan"></div>
+            <div class="form-group"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" placeholder="03XX XXXXXXX"></div>
+          </div>
+          <div class="form-group">
+            <label for="requests">Special requests</label>
+            <textarea id="requests" name="requests" rows="4" placeholder="Birthday, window seat, high chair..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-red" style="width:100%;">Reserve my table</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><div class="brand">Food <span>Heaven</span></div><p>Karachi's favorite fast-food spot. Flame-grilled, 100% Halal and delivered hot to your door.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="deals.html">Hot Deals</a></li><li><a href="about.html">Our Story</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Flagship Branch</h4><ul><li>123 Main Street, Clifton Block 4, Karachi</li><li>12:00 PM – 2:00 AM</li><li>0312 1028213</li><li>imrantalha957@gmail.com</li></ul></div>
+      <div><h4>Quality Highlights</h4><ul><li>✔ 100% Fresh &amp; Halal</li><li>✔ 30-Min Delivery</li><li>✔ Cash &amp; Card Accepted</li></ul></div>
+    </div>
+    <div class="footer-bottom">© 2026 Food Heaven, Karachi. All rights reserved.</div>
+  </footer>
+
+</body>
+</html>
